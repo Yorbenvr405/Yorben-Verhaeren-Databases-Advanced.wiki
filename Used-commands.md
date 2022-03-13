@@ -15,3 +15,4 @@ Here are the commands that I frequently used.
 - `use DatabaseName`: using another database.
 - `db.NameTable.insert({"keyname": "Sommething"})`: inserting data.
 - `show collections;`: Vieuwing all the data of the database.
+- `db.NameTable.find()`: all the documented data.
