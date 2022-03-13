@@ -14,3 +14,4 @@ Here are the commands that I frequently used.
 - mongo: Starting the shell.
 - use DatabaseName: using another database.
 - db.NameTable.insert({"keyname": "Sommething"}): inserting data.
+- show.collections: Vieuwing all the data of the database.
