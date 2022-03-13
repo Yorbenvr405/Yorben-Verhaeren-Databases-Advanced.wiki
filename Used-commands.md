@@ -1,4 +1,4 @@
-# Frequently used commands
+# Used commands
 
 For this tool to run it needs some commands for example to run the bash file.
 
