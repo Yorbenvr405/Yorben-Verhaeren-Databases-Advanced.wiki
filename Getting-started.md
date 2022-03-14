@@ -11,4 +11,4 @@ To get started I was looking what that the tools did so i could use them.
 - https://www.youtube.com/watch?v=0Dv94qlpmd4&ab_channel=Tutplus24
 
 ### Redis
-- ...
+- https://www.youtube.com/watch?v=OUK_W5oYGd8&ab_channel=CodeSpace
