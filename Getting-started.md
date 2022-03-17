@@ -12,3 +12,4 @@ To get started I was looking what that the tools did so i could use them.
 
 ### Redis (_Setting data in cash_)
 - https://www.youtube.com/watch?v=OUK_W5oYGd8&ab_channel=CodeSpace
+- https://www.youtube.com/watch?v=jgpVdJB2sKQ&ab_channel=WebDevSimplified
