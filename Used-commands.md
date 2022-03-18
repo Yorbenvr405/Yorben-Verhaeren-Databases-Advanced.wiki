@@ -19,5 +19,5 @@ Here are the commands that I frequently used.
 
 ### WSL Redis
 - `redis-server`: Starting the Redis server.
-- `redis-server -p 6380`: Using different Redis port.
+- `redis-server -p 6380`: Using different port for Redis for example 6380.
 - `redis-cli ping`: Testing if Redis server is runing (normally you will get an answer: PONG).
