@@ -13,8 +13,6 @@ To get started I was looking what that the tools did so i could use them.
 ### Redis (_Setting data in cash_)
 - https://www.youtube.com/watch?v=OUK_W5oYGd8&ab_channel=CodeSpace
 - https://www.youtube.com/watch?v=jgpVdJB2sKQ&ab_channel=WebDevSimplified
-
-
 - https://code.visualstudio.com/docs/remote/troubleshooting#_wsl-tips
 - https://linuxhint.com/change-default-port-redis/
 - https://stackoverflow.com/questions/37943778/how-to-set-get-pandas-dataframe-to-from-redis
