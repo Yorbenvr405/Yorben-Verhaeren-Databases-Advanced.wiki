@@ -12,7 +12,12 @@ Here are the commands that I frequently used.
 ### CMD MongoDB
 - `mongod`: Starting the server.
 - `mongo`: Starting the shell.
-- `use DatabaseName`: using another database.
+- `use DatabaseName`: Using another database.
 - `db.NameTable.insert({"keyname": "Sommething"})`: inserting data.
 - `show collections;`: Vieuwing all the data of the database.
 - `db.NameTable.find()`: all the documented data.
+
+### WSL Redis
+- `redis-server`: Starting the Redis server.
+- `redis-server -p 6380`: Using different Redis port.
+- `redis-cli ping`: Testing if Redis server is runing (normally you will get an answer: PONG).
