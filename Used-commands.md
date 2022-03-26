@@ -5,7 +5,7 @@ For this tool to run it needs some commands for example to run the bash file.
 Here are the commands that I frequently used.
 
 ### Git bash
-- `cd`: Going to directry.
+- `cd`: Going to directory.
 - `ls`: Whats in the folder.
 - `cat`: printing whats in the file.
 - `chmod +x filname.exe`: changing the file promissions for executing.
