@@ -8,6 +8,7 @@ Here are the commands that I frequently used.
 - `cd`: Going to directry.
 - `ls`: Whats in the folder.
 - `cat`: printing whats in the file.
+- `chmod +x filname.exe`: changing the file promissions for executing.
 
 ### CMD MongoDB
 - `mongod`: Starting the server.
