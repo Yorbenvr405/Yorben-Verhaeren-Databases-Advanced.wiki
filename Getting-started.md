@@ -25,3 +25,4 @@ To get started I was looking what that the tools did so i could use them.
 - https://www.cloudsavvyit.com/14993/how-to-quickly-deploy-redis-as-a-docker-container/
 - https://developpaper.com/install-and-deploy-redis-using-docker-configuration-file-startup/
 - https://www.youtube.com/watch?v=xb3v2kTJM28&ab_channel=CoderVlogger
+- https://www.youtube.com/watch?v=xb3v2kTJM28
